@@ -50,9 +50,9 @@ Contenidos:
 | `site.webmanifest` | Manifiesto con rutas relativas e iconos de `assets/brand/`. |
 | `assets/brand/` | Logotipos oficiales e iconos, con su README. |
 | `assets/fonts/roboto-var-latin.woff2` | Roboto variable, recortada a caracteres latinos. |
-| `assets/sindi-y-cato.webp` | Ilustración original de Sindi y Cato (de la app del equipo), sin modificar. |
-| `assets/cartel-servatur-altamar.webp`, `assets/servatur-altamar-aerea.mp4`, `assets/servatur-altamar-aerea-thumb.jpg`, `assets/README-PUBLICACION.md` | Material de la campaña Servatur Altamar. |
-| `assets/sindi-y-cato-divulgacion.mp4`, `assets/sindi-y-cato-thumb.jpg` | Pieza audiovisual de Sindi y Cato y su miniatura. |
+| `assets/images/sindi-y-cato.webp` | Ilustración original de Sindi y Cato (de la app del equipo), sin modificar. |
+| `assets/posters/cartel-servatur-altamar.webp`, `assets/videos/campanas/servatur-altamar-aerea.mp4`, `assets/thumbnails/servatur-altamar-aerea-thumb.jpg`, `docs/servatur-altamar-nota-publicacion.md` | Material de la campaña Servatur Altamar. |
+| `assets/videos/sindi-y-cato/sindi-y-cato-divulgacion.mp4`, `assets/thumbnails/sindi-y-cato-divulgacion-thumb.jpg` | Pieza audiovisual de Sindi y Cato y su miniatura. |
 
 ## Publicación con GitHub Pages
 
@@ -71,10 +71,10 @@ Archivos alojados en `assets/` y enlazados desde la sección `#campanas` de `ind
 
 | Archivo | Descripción |
 | --- | --- |
-| `assets/cartel-servatur-altamar.webp` | Cartel de campaña, WebP 480 × 853 px. Se muestra con carga diferida y se amplía al pulsarlo (`<dialog>`, se cierra con Esc). |
-| `assets/servatur-altamar-aerea.mp4` | Plano aéreo vertical del hotel y su entorno: H.264 High, yuv420p, 720 × 1280 px, 27 s, sin audio, 3,1 MB, con `moov` al principio (carga rápida). |
-| `assets/servatur-altamar-aerea-thumb.jpg` | Miniatura (poster) del vídeo, 480 × 853 px. |
-| `assets/README-PUBLICACION.md` | Nota de publicación que acompañaba al material. |
+| `assets/posters/cartel-servatur-altamar.webp` | Cartel de campaña, WebP 480 × 853 px. Se muestra con carga diferida y se amplía al pulsarlo (`<dialog>`, se cierra con Esc). |
+| `assets/videos/campanas/servatur-altamar-aerea.mp4` | Plano aéreo vertical del hotel y su entorno: H.264 High, yuv420p, 720 × 1280 px, 27 s, sin audio, 3,1 MB, con `moov` al principio (carga rápida). |
+| `assets/thumbnails/servatur-altamar-aerea-thumb.jpg` | Miniatura (poster) del vídeo, 480 × 853 px. |
+| `docs/servatur-altamar-nota-publicacion.md` | Nota de publicación que acompañaba al material. |
 
 El vídeo usa `preload="none"`, controles nativos y no se reproduce automáticamente: no se descarga hasta que la persona pulsa «play».
 
@@ -88,8 +88,8 @@ Archivos alojados en `assets/` y enlazados desde el bloque `#sindi-video`, dentr
 
 | Archivo | Descripción |
 | --- | --- |
-| `assets/sindi-y-cato-divulgacion.mp4` | Pieza vertical de la serie: H.264 High, yuv420p, 540 × 950 px (≈ 9:16), 24 fps, audio AAC-LC estéreo 44,1 kHz, 60,05 s (se muestra como 1:00), 5,97 MB, con `moov` al principio (carga rápida). Sin recodificar. |
-| `assets/sindi-y-cato-thumb.jpg` | Miniatura (poster) del vídeo, JPG 540 × 950 px, 83 KB. |
+| `assets/videos/sindi-y-cato/sindi-y-cato-divulgacion.mp4` | Pieza vertical de la serie: H.264 High, yuv420p, 540 × 950 px (≈ 9:16), 24 fps, audio AAC-LC estéreo 44,1 kHz, 60,05 s (se muestra como 1:00), 5,97 MB, con `moov` al principio (carga rápida). Sin recodificar. |
+| `assets/thumbnails/sindi-y-cato-divulgacion-thumb.jpg` | Miniatura (poster) del vídeo, JPG 540 × 950 px, 83 KB. |
 
 El reproductor usa `preload="none"`, controles nativos, `playsinline` y la miniatura como portada; no se reproduce automáticamente y no se descarga hasta que la persona pulsa «play». Debajo hay un enlace para descargar el MP4. El encuadre usa `aspect-ratio:540/950` con `object-fit:contain`.
 
@@ -123,7 +123,7 @@ Bloque sonoro de identidad de comunicación de UGT FeSMC Canarias, situado justo
 
 | Archivo | Descripción |
 | --- | --- |
-| `assets/mil-voces-un-corazon.mp3` | Himno, copia **idéntica byte a byte** al archivo original («Mil Voces, Un Corazón.mp3»): MP3 de 4:09 (248,8 s), 184 kbps, 48 kHz estéreo, 5,5 MB (5.737.597 bytes), SHA-256 `21166dca…598bb3`. No se ha recodificado ni se le han quitado etiquetas. |
+| `assets/audio/mil-voces-un-corazon.mp3` | Himno, copia **idéntica byte a byte** al archivo original («Mil Voces, Un Corazón.mp3»): MP3 de 4:09 (248,8 s), 184 kbps, 48 kHz estéreo, 5,5 MB (5.737.597 bytes), SHA-256 `21166dca…598bb3`. No se ha recodificado ni se le han quitado etiquetas. |
 
 Contenido del bloque: título, subtítulo y texto indicados por el equipo, cuatro ideas clave (Una Federación · Ocho islas · Mil voces · Un mismo compromiso), la línea «Derechos laborales, igualdad, participación y comunidad», el reproductor y la letra desplegable (tomada de las etiquetas del propio MP3).
 
