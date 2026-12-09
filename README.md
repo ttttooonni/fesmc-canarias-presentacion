@@ -7,6 +7,7 @@ Versión 3.0 de la web estática de presentación de la propuesta de comunicaci�
 Orden de la página (`index.html`, anclas entre paréntesis):
 
 1. Portada (`#inicio`).
+   Justo debajo, **himno «Mil Voces, Un Corazón»** (`#himno`): bloque sonoro con reproductor HTML5 (ver más abajo).
 2. El punto de partida (`#reto`).
 3. La propuesta: seis módulos (`#propuesta`).
 4. Panel de ejemplo con datos ficticios (`#demo`).
@@ -116,6 +117,39 @@ Tema, según lo que se ve y se oye en la pieza: una conversación entre Sindi y 
 - Sin dependencias externas, compilación ni backend. Un script mínimo (sin librerías) abre el cartel ampliado y hace aparecer los bloques con suavidad; sin JavaScript la web se ve completa. Las animaciones se desactivan con «reducir movimiento».
 - Para editar, modifica `index.html` y realiza un commit en `main`.
 
+## Himno «Mil Voces, Un Corazón» (`#himno`)
+
+Bloque sonoro de identidad de comunicación de UGT FeSMC Canarias, situado justo debajo de la portada y de la cinta de lemas, antes de «El punto de partida». No es una página musical aparte: forma parte de la presentación institucional y mantiene su estética (rojo UGT #E4002B, gris oscuro, blanco, Roboto alojada e iconos SVG en línea).
+
+| Archivo | Descripción |
+| --- | --- |
+| `assets/mil-voces-un-corazon.mp3` | Himno, copia **idéntica byte a byte** al archivo original («Mil Voces, Un Corazón.mp3»): MP3 de 4:09 (248,8 s), 184 kbps, 48 kHz estéreo, 5,5 MB (5.737.597 bytes), SHA-256 `21166dca…598bb3`. No se ha recodificado ni se le han quitado etiquetas. |
+
+Contenido del bloque: título, subtítulo y texto indicados por el equipo, cuatro ideas clave (Una Federación · Ocho islas · Mil voces · Un mismo compromiso), la línea «Derechos laborales, igualdad, participación y comunidad», el reproductor y la letra desplegable (tomada de las etiquetas del propio MP3).
+
+Reproductor (HTML5 `<audio>` único, sin dependencias ni servicios externos):
+
+- `preload="none"`: el MP3 (5,5 MB) no se descarga hasta que la persona pulsa «play». Nunca hay reproducción automática.
+- Botón de reproducir/pausar (`aria-pressed`), barra de progreso con teclado (`aria-valuetext` «1:23 de 4:09»), tiempo transcurrido y duración (muestra 4:09 antes de cargar los metadatos), volumen y silenciar. En iOS, donde el volumen no se puede cambiar por JavaScript, se oculta el deslizador y queda el botón de silenciar.
+- Ecualizador animado solo mientras suena y con «reducir movimiento» desactivado; enfoque visible; objetivos táctiles de 44 px o más.
+- Sin JavaScript se muestra un `<audio controls>` nativo y un enlace de descarga dentro de `<noscript>`.
+- Convivencia con los vídeos: si cualquier `<video>` de la página empieza a reproducirse con sonido, la música se pausa (y avisa en pantalla); si la música empieza mientras un vídeo suena, el vídeo se pausa. Un vídeo silenciado no interfiere. Funciona también con vídeos que se añadan en el futuro.
+
+### Derechos y condiciones de Suno (pendiente de comprobar)
+
+Las etiquetas del MP3 indican «made with suno». Antes de presentar la canción como música institucional hay que comprobar con qué plan de Suno se generó, porque las condiciones difieren (Términos de Servicio de Suno, revisión del 10 de agosto de 2026, vigentes desde el 3 de septiembre de 2026, <https://suno.com/terms>; ayuda: <https://help.suno.com/en/articles/2746945> y <https://help.suno.com/en/articles/2410177>):
+
+- **Plan gratuito (Basic/Free):** las canciones solo pueden usarse con fines personales y no comerciales; según la ayuda de Suno, la propietaria de esas canciones es Suno. Contratar un plan después **no** da una licencia retroactiva.
+- **Planes Pro o Premier:** Suno cede a la persona suscriptora sus derechos sobre el resultado y concede derechos de uso comercial, siempre que se haya obtenido una descarga permitida dentro del cupo del plan. No hace falta atribuir a Suno (aunque lo agradecen). Suno no garantiza que el resultado tenga derechos de autor.
+- Los términos no definen el uso «institucional» o sindical: si una web pública de una organización cuenta como uso comercial debe decidirlo quien revise los derechos. También conviene guardar la prueba del plan y de la fecha de creación, y no alterar las marcas o metadatos que Suno añade al archivo (los términos lo prohíben cuando sirve para ocultar su procedencia).
+- Es responsabilidad de la persona usuaria no vulnerar derechos de terceros con la letra o el audio.
+
+Este resumen no es asesoramiento jurídico.
+
+### Metadatos incluidos en el MP3
+
+El archivo se publica sin modificar y **sus etiquetas internas son públicas** para quien lo descargue: título, el nombre de usuario de la cuenta de Suno que lo generó (`dissonantconvolution7469`), un comentario «made with suno» con la fecha de creación y el identificador de la canción en Suno, la letra completa y la carátula incrustada. Si no se quiere exponer el nombre de la cuenta, habría que generar una copia limpia (con otro nombre de archivo, conservando el original); no se ha hecho para respetar la instrucción de no modificar el archivo.
+
 ## Comprobaciones
 
 - `npx html-validate@8 index.html` sin errores.
@@ -125,5 +159,7 @@ Tema, según lo que se ve y se oye en la pieza: una conversación entre Sindi y 
 
 - Versión en negativo de UGT FeSMC Canarias y originales vectoriales de los logotipos (ver `assets/brand/README.md`).
 - Confirmar la autorización de uso de los logotipos en esta presentación pública.
+- Comprobar el plan de Suno con el que se generó el himno y si su uso en esta web es admisible (ver «Derechos y condiciones de Suno»); decidir si se publica el MP3 con sus metadatos (cuenta de Suno, identificador, letra) o una copia limpia.
+- Revisar la letra del himno y su difusión oficial antes de presentarlo como música institucional.
 - Revisar y validar los textos de ejemplo antes de usar cualquier maqueta como pieza real.
 - Revisar el material audiovisual recibido de Sindi y Cato antes de publicarlo: contenido jurídico (referencia a una sentencia del TSJ de Canarias), rótulos, audio y derechos/autorizaciones de imagen y sonido.
