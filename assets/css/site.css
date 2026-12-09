@@ -152,6 +152,9 @@ p{margin:0}
 .hm-range::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:0}
 .hm-range:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .hm-state{min-height:1.4em;margin-top:12px!important;font-size:var(--fs-xs);color:#B9BDC4}.hm-state.err{color:#FFB3BF}
+.hm-error{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#1E2126;border:1px solid rgba(255,255,255,.18);color:#fff;font-size:15px;line-height:1.45}
+.hm-error a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hm-error a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .hm-nojs{display:grid;gap:10px}.hm-nojs audio{width:100%}.hm-nojs a{color:#fff}
 .hm-letra{margin-top:28px;border-top:1px solid var(--linea);padding-top:8px}
 .hm-letra summary{cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;font-weight:700;list-style:none}
