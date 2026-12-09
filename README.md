@@ -9,6 +9,8 @@ Versión 2.0 de la web estática de presentación de la propuesta de comunicaci�
 - Una maqueta visual de panel con datos expresamente ficticios.
 - Un flujo de trabajo desde la propuesta hasta la publicación.
 - La línea audiovisual divulgativa «Sindi y Cato».
+- Una sección de campaña del Hotel Servatur Altamar con los nombres reproducidos del cartel facilitado.
+- Referencia a ocho vídeos recibidos, todavía pendientes de revisión y publicación web.
 - Una propuesta de fases para validar e implantar el proyecto gradualmente.
 
 ## Publicación con GitHub Pages
@@ -29,6 +31,8 @@ La URL solo debe considerarse publicada cuando GitHub Pages confirme el desplieg
 - No incluye acceso ni autenticación a la herramienta interna.
 - No publicar datos personales, borradores, documentación interna ni credenciales.
 - Confirmar autorización de logotipos, fotografías y materiales de terceros antes de utilizarlos.
+- La sección Servatur Altamar reproduce el cartel aportado; comprobar autorización de imagen y vigencia de la candidatura antes de difundirlo.
+- Los ocho vídeos recibidos no están alojados en el repositorio ni se reproducen en la web. Revisar derechos de imagen, audio y consentimiento, y optimizar los archivos antes de publicarlos.
 - Revisar y validar los textos institucionales antes de presentarla como comunicación oficial.
 - Los contenidos laborales y sindicales deben contrastarse con fuentes fiables antes de su difusión.
 
