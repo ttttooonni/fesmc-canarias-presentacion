@@ -1,30 +1,29 @@
 # UGT FeSMC Canarias — Presentación pública
 
-Versión 3.1 de la web estática de presentación de la propuesta de comunicación digital: identidad UGT, comunicación multiformato, inteligencia artificial aplicada con revisión humana, la serie divulgativa «Sindi y Cato», campañas, recursos audiovisuales e identidad sonora.
+Versión 4.0 (rediseño integral premium, concepto «Una Federación. Ocho islas. Una voz que conecta»; rama `redesign/web-premium-integral`) de la web estática de presentación de la propuesta de comunicación digital: identidad UGT, comunicación multiformato, inteligencia artificial aplicada con revisión humana, la serie divulgativa «Sindi y Cato», campañas, recursos audiovisuales e identidad sonora.
+
+El sistema de diseño del rediseño (paleta, tipografía, retícula, componentes y movimiento) está en [`docs/SISTEMA-DISENO.md`](docs/SISTEMA-DISENO.md) y la auditoría previa al rediseño en [`docs/AUDITORIA-REDISENO.md`](docs/AUDITORIA-REDISENO.md).
 
 La auditoría del material recibido en diciembre de 2026 (inventario, procedencia, duplicados, clasificación y permisos pendientes) está en [`docs/AUDITORIA-MATERIALES.md`](docs/AUDITORIA-MATERIALES.md).
 
 ## Qué presenta
 
-Navegación principal (siete apartados): **Proyecto** (`#inicio`), **Estrategia** (`#reto`, que agrupa 01–06), **Sindi y Cato** (`#sindi`), **Campañas** (`#campanas`), **Audiovisual** (`#audiovisual`), **Identidad sonora** (`#himno`) y **Formación y participación** (`#participacion`).
+Navegación principal (siete enlaces en escritorio, ≥ 1181 px): **Proyecto** (`#inicio`), **Estrategia** (`#reto`, que agrupa 01–05), **Sindi y Cato** (`#sindi`), **Campañas** (`#campanas`), **Audiovisual** (`#audiovisual`), **Identidad sonora** (`#himno`) y **Participación** (`#participacion`). El botón **Menú · índice de secciones** abre un índice a pantalla completa (móvil y escritorio) con todas las secciones agrupadas en Proyecto, Estrategia, Contenidos y Marca y futuro.
 
 Orden de la página (`index.html`, anclas entre paréntesis):
 
-1. Portada (`#inicio`).
-   Justo debajo, **identidad sonora «Mil Voces, Un Corazón»** (`#himno`): recurso musical del proyecto con reproductor HTML5 (ver más abajo).
-2. El punto de partida (`#reto`), con un índice de los apartados de estrategia.
-3. La propuesta: seis módulos (`#propuesta`).
-4. Panel de ejemplo con datos ficticios (`#demo`).
-5. Metodología (`#metodo`).
-6. **Una información. Múltiples formas de comunicar** (`#multiformato`): una pieza de origen, diez formatos y cinco maquetas, todas marcadas «Demostración · contenido de ejemplo, no es una publicación oficial».
-7. **Inteligencia artificial aplicada** (`#ia`): posibilidades reales, revisión humana, herramientas existentes frente a propuestas, y reglas de uso.
-8. **Sindi y Cato** (`#sindi`): ilustración original, los dos personajes, seis posibilidades de uso como propuesta y la galería de vídeos de la serie (`#sindi-video`: `#sindi-presentacion` y `#sindi-divulgacion`).
-9. **Campañas** (`#campanas`): un bloque por campaña (por ahora, Hotel Servatur Altamar en `#campanas-centros`) con nombre, objetivo, equipo, cartel, vídeo y material relacionado.
-10. **Recursos audiovisuales** (`#audiovisual`): vídeo institucional (`#comunicacion-institucional`) y mediateca de todas las piezas.
-11. **Identidad visual** (`#identidad`): logotipos oficiales y colores.
-12. Siguientes pasos y **Formación y participación** (`#pasos`, `#participacion`) y cierre.
-
-Líneas de comunicación (las mismas letras que la auditoría): **A** Comunicación institucional · **B** Sindi y Cato · **C** Campañas sindicales · **D** Identidad sonora.
+1. **Portada** (`#inicio`): titular «Una Federación. Ocho islas. Una voz que conecta», llamadas «Conocer la propuesta» y «Descubrir Sindi y Cato» y el motivo abstracto de las ocho islas (ocho puntos unidos por una línea; no es un mapa).
+2. **Identidad sonora «Mil Voces, Un Corazón»** (`#himno`): recurso musical del proyecto con reproductor HTML5 (ver más abajo).
+3. **01 · El reto** (`#reto`): cinco retos y el contraste entre la situación cotidiana y la oportunidad.
+4. **02 · La propuesta** (`#propuesta`): siete líneas de trabajo, el entorno modular y el panel de ejemplo con datos ficticios (`#demo`).
+5. **03 · Metodología** (`#metodo`): seis fases (Escuchar, Planificar, Crear, Validar, Difundir, Medir) en una línea de tiempo interactiva.
+6. **04 · Una información. Múltiples formas de comunicar** (`#multiformato`): una pieza de origen, diez formatos y ocho maquetas, todas marcadas «Demostración · contenido de ejemplo, no es una publicación oficial».
+7. **05 · Inteligencia artificial aplicada** (`#ia`): ecuación «IA como herramienta + criterio sindical + revisión humana = comunicación responsable», aplicaciones posibles, garantías y herramientas existentes frente a propuestas.
+8. **06 · Sindi y Cato** (`#sindi`): ilustración original, los dos personajes, la galería de vídeos de la serie (`#sindi-video`: `#sindi-presentacion` y `#sindi-divulgacion`) y seis posibilidades de uso como propuesta.
+9. **07 · Campañas** (`#campanas`): un bloque por campaña (por ahora, Hotel Servatur Altamar en `#campanas-centros`) con contexto, objetivo, material, autorizaciones, equipo, cartel y vídeo.
+10. **08 · Recursos audiovisuales** (`#audiovisual`): vídeo institucional (`#comunicacion-institucional`) y mediateca de todas las piezas.
+11. **09 · Identidad visual** (`#identidad`): logotipos oficiales, colores y tipografía.
+12. **10 · Siguientes pasos y Formación y participación** (`#pasos`, `#participacion`) y cierre oscuro «Ocho islas. Una Federación. Una voz».
 
 Contenidos:
 
@@ -54,7 +53,11 @@ Contenidos:
 
 | Ruta | Contenido |
 | --- | --- |
-| `index.html` | Toda la web: HTML, CSS y scripts mínimos (reproductor de audio, cartel ampliado, un solo medio sonando a la vez, portadas de vídeo diferidas y aparición suave de bloques). |
+| `index.html` | Contenido y marcado semántico de toda la web, sin CSS ni JavaScript en línea. |
+| `assets/css/site.css` | Todo el estilo del rediseño (tokens en `:root`). |
+| `assets/js/site.js` | JavaScript propio: menú / índice accesible, sección activa, barra de progreso, línea de tiempo de la metodología, cartel ampliado, reproductor de audio, un solo medio sonando a la vez, portadas de vídeo diferidas, aparición suave y aviso si un vídeo no carga. |
+| `assets/images/og-portada.jpg` | Imagen para compartir en redes (Open Graph / Twitter), 1200 × 630 px, generada a partir de la nueva portada. |
+| `docs/SISTEMA-DISENO.md`, `docs/AUDITORIA-REDISENO.md` | Sistema de diseño y auditoría previa al rediseño. |
 | `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` | Iconos a partir del símbolo oficial de UGT. `favicon.svg` incrusta el PNG oficial (no hay vector original). |
 | `site.webmanifest` | Manifiesto con rutas relativas e iconos de `assets/brand/`. |
 | `assets/brand/` | Logotipos oficiales e iconos, con su README. |
@@ -67,7 +70,7 @@ Contenidos:
 | `assets/audio/mil-voces-un-corazon.mp3` | Recurso musical «Mil Voces, Un Corazón». |
 | `docs/AUDITORIA-MATERIALES.md` | Auditoría del material recibido. |
 
-Estructura de `assets/`: `brand/` (logotipos, sin duplicar en otra carpeta), `fonts/`, `images/`, `posters/` (carteles), `thumbnails/` (portadas de vídeo), `videos/institucional/`, `videos/sindi-y-cato/`, `videos/campanas/` y `audio/`. Los nombres describen el contenido; el identificador original de cada archivo está en la auditoría. Ningún archivo supera los 15 MB.
+Estructura de `assets/`: `brand/` (logotipos, sin duplicar en otra carpeta), `css/`, `js/`, `fonts/`, `images/`, `posters/` (carteles), `thumbnails/` (portadas de vídeo), `videos/institucional/`, `videos/sindi-y-cato/`, `videos/campanas/` y `audio/`. Los nombres describen el contenido; el identificador original de cada archivo está en la auditoría. Ningún archivo supera los 15 MB.
 
 ## Publicación con GitHub Pages
 
@@ -91,7 +94,7 @@ Archivos alojados en `assets/posters/`, `assets/videos/campanas/` y `assets/thum
 | `assets/thumbnails/servatur-altamar-aerea-thumb.jpg` | Miniatura (poster) del vídeo, 480 × 853 px. |
 | `docs/servatur-altamar-nota-publicacion.md` | Nota de publicación que acompañaba al material. |
 
-El vídeo usa `preload="none"`, controles nativos y no se reproduce automáticamente: no se descarga hasta que la persona pulsa «play».
+El vídeo usa `preload="metadata"`, controles nativos y no se reproduce automáticamente; el navegador puede descargar solo los metadatos iniciales (duración y tamaño).
 
 No se mezclan campañas ni organizaciones: solo se añadirá otra campaña cuando su material esté verificado y se identifique claramente como de UGT FeSMC Canarias. El material de elecciones sindicales y de movilizaciones recibido no se publica (ver la auditoría).
 
@@ -108,7 +111,7 @@ Archivos alojados en `assets/videos/sindi-y-cato/` y `assets/thumbnails/`, enlaz
 | `assets/videos/sindi-y-cato/sindi-y-cato-presentacion-ugt-canarias.mp4` | Primera parte (0:00–1:07) del original 83644.mp4, cuya segunda parte es la misma pieza de divulgación. H.264 High, yuv420p, 614 × 1080 px, 24 fps, AAC-LC 128 kb/s, 67 s, 13,3 MB, `+faststart`. Recodificado desde HEVC (87 MB, 2:05) con CRF 26; imagen sin retocar y fundido de audio de 0,6 s al final. |
 | `assets/thumbnails/sindi-y-cato-presentacion-ugt-canarias-thumb.webp` | Portada WebP 480 × 854 px, 64 KB. |
 
-El reproductor usa `preload="none"`, controles nativos, `playsinline` y la miniatura como portada; no se reproduce automáticamente y no se descarga hasta que la persona pulsa «play». Debajo hay un enlace para descargar el MP4. El encuadre usa `aspect-ratio:540/950` con `object-fit:contain`.
+El reproductor usa `preload="metadata"`, controles nativos, `playsinline` y la miniatura como portada; no se reproduce automáticamente y el vídeo completo solo se descarga al pulsar «play». Debajo hay un enlace para descargar el MP4. El encuadre usa `aspect-ratio:540/950` con `object-fit:contain`.
 
 Tema de «Una conversación sobre derechos», según lo que se ve y se oye en la pieza: una conversación entre Sindi y Cato sobre trabajadoras que, tras muchos años, se encuentran con que «ya no cuentan con ellas»; una trabajadora de supermercado acude a la oficina de UGT FeSMC Canarias de Maspalomas porque la han despedido; y un cierre que presenta «Un caso real en Canarias» con una referencia a una sentencia del TSJ de Canarias. Las referencias jurídicas, los rótulos, el audio y los derechos de imagen y sonido están **pendientes de revisión**; la web no recoge ninguna conclusión jurídica de la pieza.
 
@@ -125,7 +128,7 @@ Las dos piezas están elaboradas con IA (etiqueta en los archivos originales) y 
 
 La presentadora está generada con IA (etiqueta de TikTok en el original) y la web lo dice expresamente.
 
-Todos los vídeos usan `preload="none"`, controles nativos, `playsinline` y no se reproducen solos. Las portadas se asignan con JavaScript cuando el vídeo se acerca a la pantalla (`data-poster`), para no competir con la carga inicial; sin JavaScript el vídeo funciona igual, pero sin portada.
+Todos los vídeos usan `preload="metadata"`, controles nativos, `playsinline` y no se reproducen solos (el audio de la identidad sonora sigue con `preload="none"`). Si un vídeo no se puede cargar, un script lo sustituye por un mensaje visible (`role="alert"`) con un enlace para descargar el MP4; funciona en los cuatro reproductores (los dos de Sindi y Cato, Servatur Altamar y el institucional). Las portadas se asignan con JavaScript cuando el vídeo se acerca a la pantalla (`data-poster`), para no competir con la carga inicial; sin JavaScript el vídeo funciona igual, pero sin portada.
 
 ## Alcance, privacidad y rigor
 
@@ -146,7 +149,7 @@ Todos los vídeos usan `preload="none"`, controles nativos, `playsinline` y no s
 
 - HTML y CSS estáticos, con la tipografía y todos los recursos alojados en el propio repositorio (sin peticiones a terceros).
 - Diseño responsive para móvil, tableta y escritorio.
-- Sin dependencias externas, compilación ni backend. Un script mínimo (sin librerías) abre el cartel ampliado y hace aparecer los bloques con suavidad; sin JavaScript la web se ve completa. Las animaciones se desactivan con «reducir movimiento».
+- Sin dependencias externas, compilación ni backend. El JavaScript propio (`assets/js/site.js`, sin librerías) gestiona el menú accesible, la línea de tiempo, el reproductor de audio, el cartel ampliado, la aparición suave de bloques y el aviso si un vídeo no carga; sin JavaScript la web se ve completa. Las animaciones se desactivan con «reducir movimiento».
 - Para editar, modifica `index.html` y realiza un commit en `main`.
 
 ## Identidad sonora: «Mil Voces, Un Corazón» (`#himno`)
@@ -184,15 +187,17 @@ El archivo se publica sin modificar y **sus etiquetas internas son públicas** p
 
 ## Comprobaciones
 
-Última ronda (rama `integracion-materiales-2027`, Chrome sin interfaz, servidor local bajo `/fesmc-canarias-presentacion/`, a 360, 390, 820 y 1366 px):
+Última ronda (rama `redesign/web-premium-integral` después de fusionar `main` bd0d3e9, Chrome sin interfaz, servidor local bajo `/fesmc-canarias-presentacion/`, a 360, 390, 768, 1024 y 1366 px):
 
-- `npx html-validate@8 index.html`: 0 errores.
-- axe-core (WCAG 2.0/2.1 A y AA) a 390 y 1366 px: 0 infracciones.
-- Lighthouse móvil: rendimiento 99–100, accesibilidad 100, buenas prácticas 100, SEO 100.
-- 16 anclas internas, todas con destino; 16 recursos locales referenciados, todos responden.
-- Ningún vídeo ni el MP3 se piden al cargar ni al recorrer la página.
-- Los cuatro vídeos avanzan al reproducirse (`readyState` 4); al iniciar uno se pausa el otro; el audio avanza, un vídeo lo pausa y el audio pausa el vídeo; el volumen responde.
-- El cartel se amplía al pulsarlo y se cierra con Esc. Sin desbordamiento horizontal y sin errores de consola.
+- `html-validate`: 0 errores.
+- axe-core (WCAG 2.0/2.1/2.2 A y AA) a 390 y 1366 px: 0 infracciones.
+- Lighthouse móvil: rendimiento 97, accesibilidad 100, buenas prácticas 100, SEO 100 (FCP 1,7 s, LCP 2,4 s, TBT 70 ms, CLS 0, 251 KiB). Escritorio: 100 / 100 / 100 / 100.
+- Sin desbordamiento horizontal, sin errores de consola, sin recursos locales que fallen, sin identificadores duplicados y sin anclas internas rotas en ningún ancho.
+- Los cuatro vídeos avanzan al reproducirse (`readyState` 4) y el MP3 también. Un solo medio a la vez: un vídeo pausa la música (y lo avisa en pantalla) y la música o un vídeo pausan los demás.
+- Los cuatro vídeos usan `preload="metadata"`: al cargar la página solo se piden unos cientos de bytes de cada uno.
+- Aviso de error probado bloqueando los MP4: los cuatro reproductores (los dos de Sindi y Cato, Servatur Altamar y el institucional) muestran el mensaje «No se ha podido cargar el vídeo.» (`role="alert"`) con el enlace «Descargar el vídeo (MP4)».
+- Menú / índice: se abre con `aria-expanded="true"`, el foco queda dentro (0 escapes en 35 tabulaciones), Esc lo cierra y devuelve el foco al botón; al elegir una sección, el menú se cierra y el foco va a esa sección.
+- Línea de tiempo de la metodología: una sola fase abierta cada vez y navegación con flechas. El cartel se amplía y se cierra con Esc, con el foco de vuelta en el botón.
 - No probado: Safari/iOS y Firefox reales. La publicación en GitHub Pages solo se puede comprobar después de fusionar en `main`.
 
 ## Pendiente
