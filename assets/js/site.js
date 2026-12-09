@@ -75,3 +75,6 @@ paint();})();
 
 /* Un solo contenido audiovisual a la vez (se registra después del reproductor para que este muestre su propio aviso) */
 (function(){document.addEventListener('play',function(e){var t=e.target;if(!t||(t.tagName!=='VIDEO'&&t.tagName!=='AUDIO')){return}var m=document.querySelectorAll('video,audio');for(var i=0;i<m.length;i++){if(m[i]!==t&&!m[i].paused){m[i].pause()}}},true);})();
+
+/* Si un vídeo no se puede cargar, se sustituye por un mensaje visible con enlace de descarga (todos los reproductores: Sindi y Cato, Servatur e institucional) */
+(function(){var vs=document.querySelectorAll('video');function fail(v){if(v.getAttribute('data-failed')){return}v.setAttribute('data-failed','1');var s=v.querySelector('source'),u=s?s.getAttribute('src'):v.getAttribute('src')||'';var m=document.createElement('p');m.className='av-error';m.setAttribute('role','alert');m.appendChild(document.createTextNode('No se ha podido cargar el vídeo. '));if(u){var a=document.createElement('a');a.href=u;a.setAttribute('download','');a.textContent='Descargar el vídeo (MP4)';m.appendChild(a)}v.style.display='none';v.parentNode.appendChild(m)}for(var i=0;i<vs.length;i++){(function(v){v.addEventListener('error',function(){fail(v)});var s=v.querySelector('source');if(s){s.addEventListener('error',function(){fail(v)})}if(v.error){fail(v)}})(vs[i])}})();
