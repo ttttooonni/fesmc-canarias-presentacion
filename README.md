@@ -51,6 +51,7 @@ Contenidos:
 | `assets/fonts/roboto-var-latin.woff2` | Roboto variable, recortada a caracteres latinos. |
 | `assets/sindi-y-cato.webp` | Ilustración original de Sindi y Cato (de la app del equipo), sin modificar. |
 | `assets/cartel-servatur-altamar.webp`, `assets/servatur-altamar-aerea.mp4`, `assets/servatur-altamar-aerea-thumb.jpg`, `assets/README-PUBLICACION.md` | Material de la campaña Servatur Altamar. |
+| `assets/sindi-y-cato-divulgacion.mp4`, `assets/sindi-y-cato-thumb.jpg` | Pieza audiovisual de Sindi y Cato y su miniatura. |
 
 ## Publicación con GitHub Pages
 
@@ -80,6 +81,19 @@ Los otros vídeos recibidos (Sindi y Cato, comunicación general, otras candidat
 
 Pendiente antes de difundir: confirmar la autorización de uso del cartel, los logotipos y la imagen de las personas que aparecen, y que el vídeo corresponde al centro de trabajo y puede difundirse públicamente.
 
+### Pieza audiovisual «Sindi y Cato» (`#sindi-video`)
+
+Archivos alojados en `assets/` y enlazados desde el bloque `#sindi-video`, dentro de la sección `#sindi` (bloque C, serie «Sindi y Cato»), separado de la galería de Servatur Altamar:
+
+| Archivo | Descripción |
+| --- | --- |
+| `assets/sindi-y-cato-divulgacion.mp4` | Pieza vertical de la serie: H.264 High, yuv420p, 540 × 950 px (≈ 9:16), 24 fps, audio AAC-LC estéreo 44,1 kHz, 60,05 s (se muestra como 1:00), 5,97 MB, con `moov` al principio (carga rápida). Sin recodificar. |
+| `assets/sindi-y-cato-thumb.jpg` | Miniatura (poster) del vídeo, JPG 540 × 950 px, 83 KB. |
+
+El reproductor usa `preload="none"`, controles nativos, `playsinline` y la miniatura como portada; no se reproduce automáticamente y no se descarga hasta que la persona pulsa «play». Debajo hay un enlace para descargar el MP4. El encuadre usa `aspect-ratio:540/950` con `object-fit:contain`.
+
+Tema, según lo que se ve y se oye en la pieza: una conversación entre Sindi y Cato sobre trabajadoras que, tras muchos años, se encuentran con que «ya no cuentan con ellas»; una trabajadora de supermercado acude a la oficina de UGT FeSMC Canarias de Maspalomas porque la han despedido; y un cierre que presenta «Un caso real en Canarias» con una referencia a una sentencia del TSJ de Canarias. Las referencias jurídicas, los rótulos, el audio y los derechos de imagen y sonido están **pendientes de revisión**; la web no recoge ninguna conclusión jurídica de la pieza.
+
 ## Alcance, privacidad y rigor
 
 - Es una presentación pública, no el espacio interno de trabajo.
@@ -91,7 +105,7 @@ Pendiente antes de difundir: confirmar la autorización de uso del cartel, los l
 - No publicar datos personales, borradores, documentación interna ni credenciales.
 - Confirmar autorización de logotipos, fotografías y materiales de terceros antes de utilizarlos.
 - La sección Servatur Altamar reproduce el cartel aportado; comprobar autorización de imagen y vigencia de la candidatura antes de difundirlo.
-- Solo el vídeo aéreo de Servatur Altamar está alojado y se reproduce en la web; los otros siete vídeos recibidos no. Revisar derechos de imagen, audio y consentimiento, y optimizar los archivos antes de publicarlos.
+- Además del vídeo aéreo de Servatur Altamar, la web aloja la pieza audiovisual de Sindi y Cato (`#sindi-video`); los demás vídeos originales recibidos no están alojados. Revisar derechos de imagen, audio y consentimiento, y optimizar los archivos antes de publicarlos.
 - Revisar y validar los textos institucionales antes de presentarla como comunicación oficial.
 - Los contenidos laborales y sindicales deben contrastarse con fuentes fiables antes de su difusión.
 
@@ -109,8 +123,7 @@ Pendiente antes de difundir: confirmar la autorización de uso del cartel, los l
 
 ## Pendiente
 
-- Subir `assets/sindi-y-cato-divulgacion.mp4` y `assets/sindi-y-cato-thumb.jpg`: la pieza audiovisual de Sindi y Cato está enlazada en `#sindi` (commit e3ae4f5), pero esos archivos aún no están en el repositorio.
 - Versión en negativo de UGT FeSMC Canarias y originales vectoriales de los logotipos (ver `assets/brand/README.md`).
 - Confirmar la autorización de uso de los logotipos en esta presentación pública.
 - Revisar y validar los textos de ejemplo antes de usar cualquier maqueta como pieza real.
-- Revisar el material audiovisual recibido de Sindi y Cato antes de publicarlo.
+- Revisar el material audiovisual recibido de Sindi y Cato antes de publicarlo: contenido jurídico (referencia a una sentencia del TSJ de Canarias), rótulos, audio y derechos/autorizaciones de imagen y sonido.
