@@ -187,15 +187,17 @@ El archivo se publica sin modificar y **sus etiquetas internas son públicas** p
 
 ## Comprobaciones
 
-Última ronda (rama `integracion-materiales-2027`, Chrome sin interfaz, servidor local bajo `/fesmc-canarias-presentacion/`, a 360, 390, 820 y 1366 px):
+Última ronda (rama `redesign/web-premium-integral` después de fusionar `main` bd0d3e9, Chrome sin interfaz, servidor local bajo `/fesmc-canarias-presentacion/`, a 360, 390, 768, 1024 y 1366 px):
 
-- `npx html-validate@8 index.html`: 0 errores.
-- axe-core (WCAG 2.0/2.1 A y AA) a 390 y 1366 px: 0 infracciones.
-- Lighthouse móvil: rendimiento 99–100, accesibilidad 100, buenas prácticas 100, SEO 100.
-- 16 anclas internas, todas con destino; 16 recursos locales referenciados, todos responden.
-- Ningún vídeo ni el MP3 se piden al cargar ni al recorrer la página.
-- Los cuatro vídeos avanzan al reproducirse (`readyState` 4); al iniciar uno se pausa el otro; el audio avanza, un vídeo lo pausa y el audio pausa el vídeo; el volumen responde.
-- El cartel se amplía al pulsarlo y se cierra con Esc. Sin desbordamiento horizontal y sin errores de consola.
+- `html-validate`: 0 errores.
+- axe-core (WCAG 2.0/2.1/2.2 A y AA) a 390 y 1366 px: 0 infracciones.
+- Lighthouse móvil: rendimiento 97, accesibilidad 100, buenas prácticas 100, SEO 100 (FCP 1,7 s, LCP 2,4 s, TBT 70 ms, CLS 0, 251 KiB). Escritorio: 100 / 100 / 100 / 100.
+- Sin desbordamiento horizontal, sin errores de consola, sin recursos locales que fallen, sin identificadores duplicados y sin anclas internas rotas en ningún ancho.
+- Los cuatro vídeos avanzan al reproducirse (`readyState` 4) y el MP3 también. Un solo medio a la vez: un vídeo pausa la música (y lo avisa en pantalla) y la música o un vídeo pausan los demás.
+- Los cuatro vídeos usan `preload="metadata"`: al cargar la página solo se piden unos cientos de bytes de cada uno.
+- Aviso de error probado bloqueando los MP4: los cuatro reproductores (los dos de Sindi y Cato, Servatur Altamar y el institucional) muestran el mensaje «No se ha podido cargar el vídeo.» (`role="alert"`) con el enlace «Descargar el vídeo (MP4)».
+- Menú / índice: se abre con `aria-expanded="true"`, el foco queda dentro (0 escapes en 35 tabulaciones), Esc lo cierra y devuelve el foco al botón; al elegir una sección, el menú se cierra y el foco va a esa sección.
+- Línea de tiempo de la metodología: una sola fase abierta cada vez y navegación con flechas. El cartel se amplía y se cierra con Esc, con el foco de vuelta en el botón.
 - No probado: Safari/iOS y Firefox reales. La publicación en GitHub Pages solo se puede comprobar después de fusionar en `main`.
 
 ## Pendiente
