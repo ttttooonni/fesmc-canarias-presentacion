@@ -487,3 +487,4 @@ footer b{color:#fff}footer small{color:#A9AEB6;font-size:var(--fs-xs)}
 @media print{.top,.menu,.to-top,.hm-player,.skip{display:none!important}.js .rv{opacity:1!important;transform:none!important}.sec,.hero,.closing{padding:24px 0}}
 .ia .note{background:rgba(255,255,255,.06);color:var(--texto-osc);border-color:var(--rojo);margin-bottom:8px}.ia .note strong{display:block;color:#fff;font-size:1.0625rem;margin-bottom:2px}.ia .note .ico{color:#fff}.ia .note p{margin:0}
 .menu-group a{color:#fff}.menu-group a:hover,.menu-group a[aria-current="true"]{color:var(--rojo-claro)}.menu-head img{margin-right:auto}
+@media (max-width:1180px){.nojs .links{display:flex;overflow-x:auto;max-width:60vw}.nojs .menu-btn{display:none}}
