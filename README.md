@@ -1,23 +1,30 @@
 # UGT FeSMC Canarias — Presentación pública
 
-Versión 3.0 de la web estática de presentación de la propuesta de comunicación digital: identidad UGT, comunicación multiformato, inteligencia artificial aplicada con revisión humana y la serie divulgativa «Sindi y Cato».
+Versión 3.1 de la web estática de presentación de la propuesta de comunicación digital: identidad UGT, comunicación multiformato, inteligencia artificial aplicada con revisión humana, la serie divulgativa «Sindi y Cato», campañas, recursos audiovisuales e identidad sonora.
+
+La auditoría del material recibido en diciembre de 2026 (inventario, procedencia, duplicados, clasificación y permisos pendientes) está en [`docs/AUDITORIA-MATERIALES.md`](docs/AUDITORIA-MATERIALES.md).
 
 ## Qué presenta
+
+Navegación principal (siete apartados): **Proyecto** (`#inicio`), **Estrategia** (`#reto`, que agrupa 01–06), **Sindi y Cato** (`#sindi`), **Campañas** (`#campanas`), **Audiovisual** (`#audiovisual`), **Identidad sonora** (`#himno`) y **Formación y participación** (`#participacion`).
 
 Orden de la página (`index.html`, anclas entre paréntesis):
 
 1. Portada (`#inicio`).
-   Justo debajo, **himno «Mil Voces, Un Corazón»** (`#himno`): bloque sonoro con reproductor HTML5 (ver más abajo).
-2. El punto de partida (`#reto`).
+   Justo debajo, **identidad sonora «Mil Voces, Un Corazón»** (`#himno`): recurso musical del proyecto con reproductor HTML5 (ver más abajo).
+2. El punto de partida (`#reto`), con un índice de los apartados de estrategia.
 3. La propuesta: seis módulos (`#propuesta`).
 4. Panel de ejemplo con datos ficticios (`#demo`).
 5. Metodología (`#metodo`).
-6. **Una información. Múltiples formas de comunicar** (`#multiformato`): una pieza de origen, diez formatos y cinco maquetas (artículo web, publicación cuadrada, guion de vídeo vertical, newsletter y boletín de audio), todas marcadas «Demostración · contenido de ejemplo, no es una publicación oficial».
-7. **Inteligencia artificial aplicada** (`#ia`): diez posibilidades reales, el principio de revisión humana, herramientas que ya existen (app del equipo y guía de marca, que no usan IA) separadas de las propuestas futuras, y reglas de uso.
-8. **Sindi y Cato** (`#sindi`): ilustración original de los personajes, seis posibilidades de uso presentadas como propuesta y la pieza audiovisual de la serie (`#sindi-video`).
-9. Campañas (`#campanas`), con los bloques A (campañas de centros de trabajo, `#campanas-centros`), B (comunicación institucional, `#comunicacion-institucional`) y C (Sindi y Cato).
-10. **Identidad visual** (`#identidad`): logotipos oficiales sobre fondos claros, oscuros y rojos, y colores.
-11. Siguientes pasos (`#pasos`) y cierre.
+6. **Una información. Múltiples formas de comunicar** (`#multiformato`): una pieza de origen, diez formatos y cinco maquetas, todas marcadas «Demostración · contenido de ejemplo, no es una publicación oficial».
+7. **Inteligencia artificial aplicada** (`#ia`): posibilidades reales, revisión humana, herramientas existentes frente a propuestas, y reglas de uso.
+8. **Sindi y Cato** (`#sindi`): ilustración original, los dos personajes, seis posibilidades de uso como propuesta y la galería de vídeos de la serie (`#sindi-video`: `#sindi-presentacion` y `#sindi-divulgacion`).
+9. **Campañas** (`#campanas`): un bloque por campaña (por ahora, Hotel Servatur Altamar en `#campanas-centros`) con nombre, objetivo, equipo, cartel, vídeo y material relacionado.
+10. **Recursos audiovisuales** (`#audiovisual`): vídeo institucional (`#comunicacion-institucional`) y mediateca de todas las piezas.
+11. **Identidad visual** (`#identidad`): logotipos oficiales y colores.
+12. Siguientes pasos y **Formación y participación** (`#pasos`, `#participacion`) y cierre.
+
+Líneas de comunicación (las mismas letras que la auditoría): **A** Comunicación institucional · **B** Sindi y Cato · **C** Campañas sindicales · **D** Identidad sonora.
 
 Contenidos:
 
@@ -29,7 +36,9 @@ Contenidos:
 - Un flujo de trabajo desde la propuesta hasta la publicación.
 - La línea audiovisual divulgativa «Sindi y Cato».
 - Una sección de campaña del Hotel Servatur Altamar con los nombres reproducidos del cartel facilitado.
-- Galería audiovisual de Servatur Altamar (cartel ampliable y vídeo vertical bajo demanda) y referencia a los ocho vídeos recibidos; los demás siguen pendientes de revisión y publicación web.
+- Galería audiovisual de Servatur Altamar (cartel ampliable y vídeo vertical bajo demanda).
+- Dos vídeos de Sindi y Cato, un vídeo institucional de UGT Gran Canaria y una mediateca con todas las piezas.
+- Una propuesta de identidad sonora («Mil Voces, Un Corazón»), que no es un himno oficial aprobado.
 - Una propuesta de fases para validar e implantar el proyecto gradualmente.
 
 ## Identidad visual y reglas de marca
@@ -45,14 +54,20 @@ Contenidos:
 
 | Ruta | Contenido |
 | --- | --- |
-| `index.html` | Toda la web: HTML, CSS y un script mínimo (cartel ampliado y aparición suave de bloques). |
+| `index.html` | Toda la web: HTML, CSS y scripts mínimos (reproductor de audio, cartel ampliado, un solo medio sonando a la vez, portadas de vídeo diferidas y aparición suave de bloques). |
 | `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` | Iconos a partir del símbolo oficial de UGT. `favicon.svg` incrusta el PNG oficial (no hay vector original). |
 | `site.webmanifest` | Manifiesto con rutas relativas e iconos de `assets/brand/`. |
 | `assets/brand/` | Logotipos oficiales e iconos, con su README. |
 | `assets/fonts/roboto-var-latin.woff2` | Roboto variable, recortada a caracteres latinos. |
 | `assets/images/sindi-y-cato.webp` | Ilustración original de Sindi y Cato (de la app del equipo), sin modificar. |
 | `assets/posters/cartel-servatur-altamar.webp`, `assets/videos/campanas/servatur-altamar-aerea.mp4`, `assets/thumbnails/servatur-altamar-aerea-thumb.jpg`, `docs/servatur-altamar-nota-publicacion.md` | Material de la campaña Servatur Altamar. |
-| `assets/videos/sindi-y-cato/sindi-y-cato-divulgacion.mp4`, `assets/thumbnails/sindi-y-cato-divulgacion-thumb.jpg` | Pieza audiovisual de Sindi y Cato y su miniatura. |
+| `assets/videos/sindi-y-cato/sindi-y-cato-divulgacion.mp4`, `assets/thumbnails/sindi-y-cato-divulgacion-thumb.jpg` | Sindi y Cato · Una conversación sobre derechos (1:00) y su portada. |
+| `assets/videos/sindi-y-cato/sindi-y-cato-presentacion-ugt-canarias.mp4`, `assets/thumbnails/sindi-y-cato-presentacion-ugt-canarias-thumb.webp` | Sindi y Cato · Compañeras y compañeros de UGT Canarias (1:07) y su portada. |
+| `assets/videos/institucional/ugt-gran-canaria-oficina-maspalomas.mp4`, `assets/thumbnails/ugt-gran-canaria-oficina-maspalomas-thumb.webp` | UGT Gran Canaria · Tu sindicato, cerca de ti (0:15) y su portada. |
+| `assets/audio/mil-voces-un-corazon.mp3` | Recurso musical «Mil Voces, Un Corazón». |
+| `docs/AUDITORIA-MATERIALES.md` | Auditoría del material recibido. |
+
+Estructura de `assets/`: `brand/` (logotipos, sin duplicar en otra carpeta), `fonts/`, `images/`, `posters/` (carteles), `thumbnails/` (portadas de vídeo), `videos/institucional/`, `videos/sindi-y-cato/`, `videos/campanas/` y `audio/`. Los nombres describen el contenido; el identificador original de cada archivo está en la auditoría. Ningún archivo supera los 15 MB.
 
 ## Publicación con GitHub Pages
 
@@ -67,7 +82,7 @@ La URL solo debe considerarse publicada cuando GitHub Pages confirme el desplieg
 
 ## Material multimedia (campaña Servatur Altamar)
 
-Archivos alojados en `assets/` y enlazados desde la sección `#campanas` de `index.html` (bloque «Campañas sindicales de centros de trabajo»):
+Archivos alojados en `assets/posters/`, `assets/videos/campanas/` y `assets/thumbnails/`, y enlazados desde la sección `#campanas` de `index.html` (bloque «Campañas sindicales de centros de trabajo»):
 
 | Archivo | Descripción |
 | --- | --- |
@@ -78,22 +93,39 @@ Archivos alojados en `assets/` y enlazados desde la sección `#campanas` de `ind
 
 El vídeo usa `preload="none"`, controles nativos y no se reproduce automáticamente: no se descarga hasta que la persona pulsa «play».
 
-Los otros vídeos recibidos (Sindi y Cato, comunicación general, otras candidaturas u organizaciones) **no** están en el repositorio ni en la galería de Servatur Altamar hasta que se clasifiquen. La web distingue tres bloques: A) campañas de centros de trabajo, B) comunicación institucional de UGT FeSMC Canarias y C) serie «Sindi y Cato» (`#sindi`).
+No se mezclan campañas ni organizaciones: solo se añadirá otra campaña cuando su material esté verificado y se identifique claramente como de UGT FeSMC Canarias. El material de elecciones sindicales y de movilizaciones recibido no se publica (ver la auditoría).
 
 Pendiente antes de difundir: confirmar la autorización de uso del cartel, los logotipos y la imagen de las personas que aparecen, y que el vídeo corresponde al centro de trabajo y puede difundirse públicamente.
 
-### Pieza audiovisual «Sindi y Cato» (`#sindi-video`)
+### Vídeos de «Sindi y Cato» (`#sindi-video`)
 
-Archivos alojados en `assets/` y enlazados desde el bloque `#sindi-video`, dentro de la sección `#sindi` (bloque C, serie «Sindi y Cato»), separado de la galería de Servatur Altamar:
+Archivos alojados en `assets/videos/sindi-y-cato/` y `assets/thumbnails/`, enlazados desde el bloque `#sindi-video` de la sección `#sindi` (línea B), separada de las campañas:
 
 | Archivo | Descripción |
 | --- | --- |
 | `assets/videos/sindi-y-cato/sindi-y-cato-divulgacion.mp4` | Pieza vertical de la serie: H.264 High, yuv420p, 540 × 950 px (≈ 9:16), 24 fps, audio AAC-LC estéreo 44,1 kHz, 60,05 s (se muestra como 1:00), 5,97 MB, con `moov` al principio (carga rápida). Sin recodificar. |
 | `assets/thumbnails/sindi-y-cato-divulgacion-thumb.jpg` | Miniatura (poster) del vídeo, JPG 540 × 950 px, 83 KB. |
+| `assets/videos/sindi-y-cato/sindi-y-cato-presentacion-ugt-canarias.mp4` | Primera parte (0:00–1:07) del original 83644.mp4, cuya segunda parte es la misma pieza de divulgación. H.264 High, yuv420p, 614 × 1080 px, 24 fps, AAC-LC 128 kb/s, 67 s, 13,3 MB, `+faststart`. Recodificado desde HEVC (87 MB, 2:05) con CRF 26; imagen sin retocar y fundido de audio de 0,6 s al final. |
+| `assets/thumbnails/sindi-y-cato-presentacion-ugt-canarias-thumb.webp` | Portada WebP 480 × 854 px, 64 KB. |
 
 El reproductor usa `preload="none"`, controles nativos, `playsinline` y la miniatura como portada; no se reproduce automáticamente y no se descarga hasta que la persona pulsa «play». Debajo hay un enlace para descargar el MP4. El encuadre usa `aspect-ratio:540/950` con `object-fit:contain`.
 
-Tema, según lo que se ve y se oye en la pieza: una conversación entre Sindi y Cato sobre trabajadoras que, tras muchos años, se encuentran con que «ya no cuentan con ellas»; una trabajadora de supermercado acude a la oficina de UGT FeSMC Canarias de Maspalomas porque la han despedido; y un cierre que presenta «Un caso real en Canarias» con una referencia a una sentencia del TSJ de Canarias. Las referencias jurídicas, los rótulos, el audio y los derechos de imagen y sonido están **pendientes de revisión**; la web no recoge ninguna conclusión jurídica de la pieza.
+Tema de «Una conversación sobre derechos», según lo que se ve y se oye en la pieza: una conversación entre Sindi y Cato sobre trabajadoras que, tras muchos años, se encuentran con que «ya no cuentan con ellas»; una trabajadora de supermercado acude a la oficina de UGT FeSMC Canarias de Maspalomas porque la han despedido; y un cierre que presenta «Un caso real en Canarias» con una referencia a una sentencia del TSJ de Canarias. Las referencias jurídicas, los rótulos, el audio y los derechos de imagen y sonido están **pendientes de revisión**; la web no recoge ninguna conclusión jurídica de la pieza.
+
+«Compañeras y compañeros de UGT Canarias»: Sindi y Cato recorren un supermercado, una cocina, una asamblea y la calle para explicar que quieren acercar UGT a la gente, contar cómo se organiza y quién representa a las personas trabajadoras; cierra con «UGT Canarias, cerca de ti, cada día». No contiene cifras ni referencias jurídicas.
+
+Las dos piezas están elaboradas con IA (etiqueta en los archivos originales) y la web lo indica.
+
+### Vídeo institucional (`#comunicacion-institucional`)
+
+| Archivo | Descripción |
+| --- | --- |
+| `assets/videos/institucional/ugt-gran-canaria-oficina-maspalomas.mp4` | Original 83633.mp4. Presentación de la oficina de UGT Gran Canaria en el Edificio Hábitat (sur de Maspalomas) y de sus servicios. H.264 High, 606 × 1080 px, 24 fps, AAC-LC 128 kb/s, 15 s, 2,2 MB, `+faststart`; recodificado desde HEVC (5,99 MB), que no se reproduce en Firefox ni en muchos Chrome/Android. |
+| `assets/thumbnails/ugt-gran-canaria-oficina-maspalomas-thumb.webp` | Portada WebP 480 × 856 px, 54 KB. |
+
+La presentadora está generada con IA (etiqueta de TikTok en el original) y la web lo dice expresamente.
+
+Todos los vídeos usan `preload="none"`, controles nativos, `playsinline` y no se reproducen solos. Las portadas se asignan con JavaScript cuando el vídeo se acerca a la pantalla (`data-poster`), para no competir con la carga inicial; sin JavaScript el vídeo funciona igual, pero sin portada.
 
 ## Alcance, privacidad y rigor
 
@@ -106,7 +138,7 @@ Tema, según lo que se ve y se oye en la pieza: una conversación entre Sindi y 
 - No publicar datos personales, borradores, documentación interna ni credenciales.
 - Confirmar autorización de logotipos, fotografías y materiales de terceros antes de utilizarlos.
 - La sección Servatur Altamar reproduce el cartel aportado; comprobar autorización de imagen y vigencia de la candidatura antes de difundirlo.
-- Además del vídeo aéreo de Servatur Altamar, la web aloja la pieza audiovisual de Sindi y Cato (`#sindi-video`); los demás vídeos originales recibidos no están alojados. Revisar derechos de imagen, audio y consentimiento, y optimizar los archivos antes de publicarlos.
+- La web aloja cuatro vídeos (Servatur Altamar, dos de Sindi y Cato y uno institucional). Tres vídeos recibidos no se publican (ver la auditoría). El contenido generado con IA se identifica como tal.
 - Revisar y validar los textos institucionales antes de presentarla como comunicación oficial.
 - Los contenidos laborales y sindicales deben contrastarse con fuentes fiables antes de su difusión.
 
@@ -117,13 +149,13 @@ Tema, según lo que se ve y se oye en la pieza: una conversación entre Sindi y 
 - Sin dependencias externas, compilación ni backend. Un script mínimo (sin librerías) abre el cartel ampliado y hace aparecer los bloques con suavidad; sin JavaScript la web se ve completa. Las animaciones se desactivan con «reducir movimiento».
 - Para editar, modifica `index.html` y realiza un commit en `main`.
 
-## Himno «Mil Voces, Un Corazón» (`#himno`)
+## Identidad sonora: «Mil Voces, Un Corazón» (`#himno`)
 
-Bloque sonoro de identidad de comunicación de UGT FeSMC Canarias, situado justo debajo de la portada y de la cinta de lemas, antes de «El punto de partida». No es una página musical aparte: forma parte de la presentación institucional y mantiene su estética (rojo UGT #E4002B, gris oscuro, blanco, Roboto alojada e iconos SVG en línea).
+Recurso musical del proyecto y **propuesta de identidad sonora** para UGT FeSMC Canarias. **No es un himno oficial aprobado** y la web lo dice así. Bloque situado justo debajo de la portada y de la cinta de lemas, antes de «El punto de partida». No es una página musical aparte: forma parte de la presentación institucional y mantiene su estética (rojo UGT #E4002B, gris oscuro, blanco, Roboto alojada e iconos SVG en línea).
 
 | Archivo | Descripción |
 | --- | --- |
-| `assets/audio/mil-voces-un-corazon.mp3` | Himno, copia **idéntica byte a byte** al archivo original («Mil Voces, Un Corazón.mp3»): MP3 de 4:09 (248,8 s), 184 kbps, 48 kHz estéreo, 5,5 MB (5.737.597 bytes), SHA-256 `21166dca…598bb3`. No se ha recodificado ni se le han quitado etiquetas. |
+| `assets/audio/mil-voces-un-corazon.mp3` | Canción, copia **idéntica byte a byte** al archivo original («Mil Voces, Un Corazón.mp3»): MP3 de 4:09 (248,8 s), 184 kbps, 48 kHz estéreo, 5,5 MB (5.737.597 bytes), SHA-256 `21166dca…598bb3`. No se ha recodificado ni se le han quitado etiquetas. |
 
 Contenido del bloque: título, subtítulo y texto indicados por el equipo, cuatro ideas clave (Una Federación · Ocho islas · Mil voces · Un mismo compromiso), la línea «Derechos laborales, igualdad, participación y comunidad», el reproductor y la letra desplegable (tomada de las etiquetas del propio MP3).
 
@@ -133,7 +165,7 @@ Reproductor (HTML5 `<audio>` único, sin dependencias ni servicios externos):
 - Botón de reproducir/pausar (`aria-pressed`), barra de progreso con teclado (`aria-valuetext` «1:23 de 4:09»), tiempo transcurrido y duración (muestra 4:09 antes de cargar los metadatos), volumen y silenciar. En iOS, donde el volumen no se puede cambiar por JavaScript, se oculta el deslizador y queda el botón de silenciar.
 - Ecualizador animado solo mientras suena y con «reducir movimiento» desactivado; enfoque visible; objetivos táctiles de 44 px o más.
 - Sin JavaScript se muestra un `<audio controls>` nativo y un enlace de descarga dentro de `<noscript>`.
-- Convivencia con los vídeos: si cualquier `<video>` de la página empieza a reproducirse con sonido, la música se pausa (y avisa en pantalla); si la música empieza mientras un vídeo suena, el vídeo se pausa. Un vídeo silenciado no interfiere. Funciona también con vídeos que se añadan en el futuro.
+- Un solo medio a la vez: un script escucha el evento `play` en `document` (fase de captura) y, cuando empieza cualquier vídeo o audio, pausa todos los demás. Si un vídeo pausa la música, el reproductor lo avisa en pantalla. Funciona también con vídeos que se añadan en el futuro.
 
 ### Derechos y condiciones de Suno (pendiente de comprobar)
 
@@ -152,14 +184,27 @@ El archivo se publica sin modificar y **sus etiquetas internas son públicas** p
 
 ## Comprobaciones
 
-- `npx html-validate@8 index.html` sin errores.
-- Capturas y pruebas automáticas (enlaces internos, imágenes, vídeo, cartel ampliado, desbordamiento horizontal, contraste con axe-core) en móvil 390 px, tableta 820 px y escritorio 1366 px.
+Última ronda (rama `integracion-materiales-2027`, Chrome sin interfaz, servidor local bajo `/fesmc-canarias-presentacion/`, a 360, 390, 820 y 1366 px):
+
+- `npx html-validate@8 index.html`: 0 errores.
+- axe-core (WCAG 2.0/2.1 A y AA) a 390 y 1366 px: 0 infracciones.
+- Lighthouse móvil: rendimiento 99–100, accesibilidad 100, buenas prácticas 100, SEO 100.
+- 16 anclas internas, todas con destino; 16 recursos locales referenciados, todos responden.
+- Ningún vídeo ni el MP3 se piden al cargar ni al recorrer la página.
+- Los cuatro vídeos avanzan al reproducirse (`readyState` 4); al iniciar uno se pausa el otro; el audio avanza, un vídeo lo pausa y el audio pausa el vídeo; el volumen responde.
+- El cartel se amplía al pulsarlo y se cierra con Esc. Sin desbordamiento horizontal y sin errores de consola.
+- No probado: Safari/iOS y Firefox reales. La publicación en GitHub Pages solo se puede comprobar después de fusionar en `main`.
 
 ## Pendiente
 
 - Versión en negativo de UGT FeSMC Canarias y originales vectoriales de los logotipos (ver `assets/brand/README.md`).
 - Confirmar la autorización de uso de los logotipos en esta presentación pública.
-- Comprobar el plan de Suno con el que se generó el himno y si su uso en esta web es admisible (ver «Derechos y condiciones de Suno»); decidir si se publica el MP3 con sus metadatos (cuenta de Suno, identificador, letra) o una copia limpia.
-- Revisar la letra del himno y su difusión oficial antes de presentarlo como música institucional.
+- Comprobar el plan de Suno con el que se generó la canción y si su uso en esta web es admisible (ver «Derechos y condiciones de Suno»); decidir si se publica el MP3 con sus metadatos (cuenta de Suno, identificador, letra) o una copia limpia.
+- Revisar la letra de la canción. No presentarla como himno oficial mientras no haya una aprobación.
 - Revisar y validar los textos de ejemplo antes de usar cualquier maqueta como pieza real.
 - Revisar el material audiovisual recibido de Sindi y Cato antes de publicarlo: contenido jurídico (referencia a una sentencia del TSJ de Canarias), rótulos, audio y derechos/autorizaciones de imagen y sonido.
+- Confirmar que se pueden publicar piezas con personas generadas con IA (presentadora de UGT Gran Canaria) y que la dirección y los servicios de la oficina están vigentes.
+- Confirmar que las piezas firmadas por UGT Gran Canaria / UGT Canarias pueden mostrarse en esta presentación de FeSMC.
+- Vídeos no publicados (79403, 83947, 85949): ver motivos y lo que falta en `docs/AUDITORIA-MATERIALES.md`.
+- Actualizar `Plan_Comunicacion_Digital_UGT_FeSMC_Canarias_2027_Ampliado_SindiCato.pptx` y exportarlo a PDF (no se ha recibido el archivo).
+- Oferta formativa real para «Formación y participación», cuando la Federación la confirme.
