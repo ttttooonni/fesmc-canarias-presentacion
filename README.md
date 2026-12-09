@@ -1,14 +1,16 @@
 # UGT FeSMC Canarias — Presentación pública
 
-Versión 4.0 (rediseño integral premium, concepto «Una Federación. Ocho islas. Una voz que conecta»; rama `redesign/web-premium-integral`) de la web estática de presentación de la propuesta de comunicación digital: identidad UGT, comunicación multiformato, inteligencia artificial aplicada con revisión humana, la serie divulgativa «Sindi y Cato», campañas, recursos audiovisuales e identidad sonora.
+Versión 4.0 (rediseño integral premium, concepto «Una Federación. Ocho islas. Una voz que conecta»; fusionado en `main` con el PR #5, commit 0273c27) de la web estática de presentación de la propuesta de comunicación digital: identidad UGT, comunicación multiformato, inteligencia artificial aplicada con revisión humana, la serie divulgativa «Sindi y Cato», campañas, recursos audiovisuales e identidad sonora.
 
 El sistema de diseño del rediseño (paleta, tipografía, retícula, componentes y movimiento) está en [`docs/SISTEMA-DISENO.md`](docs/SISTEMA-DISENO.md) y la auditoría previa al rediseño en [`docs/AUDITORIA-REDISENO.md`](docs/AUDITORIA-REDISENO.md).
+
+La auditoría posterior a la fusión del rediseño (despliegue, menú, responsive, medios, permisos pendientes, Lighthouse y accesibilidad) está en [`docs/AUDITORIA-POSTFUSION.md`](docs/AUDITORIA-POSTFUSION.md).
 
 La auditoría del material recibido en diciembre de 2026 (inventario, procedencia, duplicados, clasificación y permisos pendientes) está en [`docs/AUDITORIA-MATERIALES.md`](docs/AUDITORIA-MATERIALES.md).
 
 ## Qué presenta
 
-Navegación principal (siete enlaces en escritorio, ≥ 1181 px): **Proyecto** (`#inicio`), **Estrategia** (`#reto`, que agrupa 01–05), **Sindi y Cato** (`#sindi`), **Campañas** (`#campanas`), **Audiovisual** (`#audiovisual`), **Identidad sonora** (`#himno`) y **Participación** (`#participacion`). El botón **Menú · índice de secciones** abre un índice a pantalla completa (móvil y escritorio) con todas las secciones agrupadas en Proyecto, Estrategia, Contenidos y Marca y futuro.
+Navegación principal (nueve enlaces en escritorio): **Inicio** (`#inicio`), **El reto** (`#reto`), **Estrategia** (`#propuesta`; se marca en 02–05), **Sindi y Cato** (`#sindi`), **Campañas** (`#campanas`), **Audiovisual** (`#audiovisual`), **Identidad sonora** (`#himno`), **Formación** (`#participacion`) y **Hoja de ruta** (`#pasos`). En tableta y móvil solo se muestra el botón **Menú · índice de secciones**, que abre un índice a pantalla completa con 13 entradas (00–12) en cuatro grupos: Inicio y diagnóstico, Estrategia y método, Contenidos y campañas, e Identidad y ejecución.
 
 Orden de la página (`index.html`, anclas entre paréntesis):
 
@@ -20,7 +22,7 @@ Orden de la página (`index.html`, anclas entre paréntesis):
 6. **04 · Una información. Múltiples formas de comunicar** (`#multiformato`): una pieza de origen, diez formatos y ocho maquetas, todas marcadas «Demostración · contenido de ejemplo, no es una publicación oficial».
 7. **05 · Inteligencia artificial aplicada** (`#ia`): ecuación «IA como herramienta + criterio sindical + revisión humana = comunicación responsable», aplicaciones posibles, garantías y herramientas existentes frente a propuestas.
 8. **06 · Sindi y Cato** (`#sindi`): ilustración original, los dos personajes, la galería de vídeos de la serie (`#sindi-video`: `#sindi-presentacion` y `#sindi-divulgacion`) y seis posibilidades de uso como propuesta.
-9. **07 · Campañas** (`#campanas`): un bloque por campaña (por ahora, Hotel Servatur Altamar en `#campanas-centros`) con contexto, objetivo, material, autorizaciones, equipo, cartel y vídeo.
+9. **07 · Campañas** (`#campanas`): un bloque por campaña (por ahora, Hotel Servatur Altamar en `#campanas-centros`) con contexto, objetivo, material, autorizaciones, cartel y vídeo (la lista del equipo se quitó en el PR #6; el cartel sigue mostrando los nombres).
 10. **08 · Recursos audiovisuales** (`#audiovisual`): vídeo institucional (`#comunicacion-institucional`) y mediateca de todas las piezas.
 11. **09 · Identidad visual** (`#identidad`): logotipos oficiales, colores y tipografía.
 12. **10 · Siguientes pasos y Formación y participación** (`#pasos`, `#participacion`) y cierre oscuro «Ocho islas. Una Federación. Una voz».
