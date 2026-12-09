@@ -1,19 +1,40 @@
 # UGT FeSMC Canarias — Presentación pública
 
-Web estática para presentar el proyecto de comunicación digital.
+Versión 2.0 de la web estática de presentación de la propuesta de comunicación digital.
 
-## Publicación
-La web se encuentra preparada para GitHub Pages. En el repositorio, entra en **Settings → Pages** y selecciona **Deploy from a branch**, rama `main`, carpeta `/(root)`.
+## Qué presenta
 
-Dirección prevista: https://ttttooonni.github.io/fesmc-canarias-presentacion/
+- El reto de coordinación y organización de contenidos.
+- La propuesta de trabajo: campañas, calendario editorial, biblioteca, revisión y evaluación.
+- Una maqueta visual de panel con datos expresamente ficticios.
+- Un flujo de trabajo desde la propuesta hasta la publicación.
+- La línea audiovisual divulgativa «Sindi y Cato».
+- Una propuesta de fases para validar e implantar el proyecto gradualmente.
 
-## Alcance y seguridad
+## Publicación con GitHub Pages
+
+1. Abre el repositorio y entra en **Settings → Pages**.
+2. En **Build and deployment**, elige **Deploy from a branch**.
+3. Selecciona la rama `main` y la carpeta `/(root)`.
+4. Pulsa **Save** y espera a que GitHub complete el despliegue.
+
+URL prevista: https://ttttooonni.github.io/fesmc-canarias-presentacion/
+
+La URL solo debe considerarse publicada cuando GitHub Pages confirme el despliegue y se pueda abrir correctamente.
+
+## Alcance, privacidad y rigor
+
 - Es una presentación pública, no el espacio interno de trabajo.
-- Los ejemplos mostrados son ficticios.
-- No incluye acceso a la herramienta interna.
+- Los datos del panel son ejemplos ficticios, no métricas reales.
+- No incluye acceso ni autenticación a la herramienta interna.
 - No publicar datos personales, borradores, documentación interna ni credenciales.
 - Confirmar autorización de logotipos, fotografías y materiales de terceros antes de utilizarlos.
-- Revisar los textos institucionales antes de presentarla como comunicación oficial.
+- Revisar y validar los textos institucionales antes de presentarla como comunicación oficial.
+- Los contenidos laborales y sindicales deben contrastarse con fuentes fiables antes de su difusión.
 
-## Edición
-Modificar `index.html`. No requiere dependencias ni compilación.
+## Tecnología y edición
+
+- HTML y CSS estáticos.
+- Diseño responsive para móvil, tableta y escritorio.
+- Sin dependencias externas, JavaScript, compilación ni backend.
+- Para editar, modifica `index.html` y realiza un commit en `main`.
